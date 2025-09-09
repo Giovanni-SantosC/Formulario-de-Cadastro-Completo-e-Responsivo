@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="description"
+        content="Esta página exibe um formulário de cadastro completo e organizado. A interface é limpa e funcional, com um fundo roxo suave. O formulário é dividido em seções claras, solicitando diversas informações do usuário, como: e-mail, data de nascimento, gênero, número de telefone e endereço completo.">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="keywords" content="formulário,cadastro,completo">
+    <meta name="author" content="Giovanni dos Santos Carvalho">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/icone-formulario.png" type="image/x-icon">
+    <title>Formulário de Cadastro Completo</title>
+</head>
+
+<body>
+    <section class="container">
+        <header>Formulário de inscrição</header>
+        <form action="#" class="form">
+            <div class="input-box">
+                <label>Nome completo</label>
+                <input type="text" placeholder="Digite seu nome completo" required>
+            </div><!--input-box-->
+
+            <div class="input-box">
+                <label>Digite seu Email</label>
+                <input type="text" placeholder="Digite seu email" required>
+            </div><!--input-box-->
+
+            <div class="column">
+                <div class="input-box">
+                <label>Número de telefone</label>
+                <input type="number" placeholder="Digite seu número de telefone" required>
+            </div><!--input-box-->
+
+            <div class="input-box">
+                <label>Data de nascimento</label>
+                <input type="date" placeholder="Digite sua data de nascimento" required>
+            </div><!--input-box-->
+            </div><!--column-->
+
+            <div class="gender-box">
+                <h3>Gênero</h3>
+                <div class="gender-option">
+                    <div class="gender">
+                        <input type="radio" id="check-male" name="gender" checked>
+                        <label for="check-male">Masculino</label>
+                    </div><!--gender-->
+
+                    <div class="gender">
+                        <input type="radio" id="check-female" name="gender" checked>
+                        <label for="check-female">Feminino</label>
+                    </div><!--gender-->
+
+                    <div class="gender">
+                        <input type="radio" id="check-other" name="gender" checked>
+                        <label for="check-other">Prefiro não dizer</label>
+                    </div><!--gender-->
+                </div><!--gender-option-->
+            </div><!--gender-box-->
+
+            <div class="input-box addres">
+                <label>Endereço</label>
+                <input type="text" placeholder="Digite seu endereço" required>
+                <input type="text" placeholder="Digite o número do seu endereço" required>
+
+                <div class="column">
+                    <div class="select-box">
+                        <select>
+                            <option hidden>País</option>
+                            <option>Brasil</option>
+                            <option>Alemanha</option>
+                            <option>Russia</option>
+                            <option>Estados Unidos</option>
+                        </select>
+                    </div><!--select-box-->
+                    <input type="text" placeholder="Digite a sua cidade" required>
+                </div><!--column-->
+
+               <div class="column">
+                     <input type="text" placeholder="Digite o seu bairro" required>
+                <input type="number" placeholder="Digite o número do CEP da sua residência" required>
+               </div><!--column-->
+            </div><!--input-box-->
+
+            <button>Enviar</button>
+        </form>
+    </section>
+</body>
+
+</html>
